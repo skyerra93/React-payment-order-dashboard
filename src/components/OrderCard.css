@@ -1,0 +1,37 @@
+.order-card {
+  width: 280px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #d9dee7;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.order-card h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.customer-name {
+  margin: 0 0 20px;
+  color: #5b6472;
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  padding: 4px 10px;
+  background-color: #e8f0fe;
+  color: #174ea6;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 20px;
+}
