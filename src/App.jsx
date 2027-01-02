@@ -9,11 +9,11 @@ function App(){
   let orderStatus = 'CREATED'
   orderStatus = 'PAID'
 
-   const orders = [
-    { id: 1, customerName: 'Siva', price: 999, status: 'CREATED' },
-    { id: 2, customerName: 'Anita', price: 12999, status: 'PAID' },
-    { id: 3, customerName: 'Ravi', price: 1499, status: 'CREATED' },
-  ]
+  const orders = [
+  { id: 1, customerName: 'Siva', productName: 'Wireless Mouse', price: 999, status: 'CREATED' },
+  { id: 2, customerName: 'Anita', productName: 'Monitor', price: 12999, status: 'PAID' },
+  { id: 3, customerName: 'Ravi', productName: 'Keyboard', price: 1499, status: 'CREATED' },
+]
 
   return (
     <main className="dashboard">
@@ -24,11 +24,11 @@ function App(){
       <p>First order price: {formatPrice(orders[0].price)}</p>
       <p>Current status: {orderStatus}</p>
 
-      <section className="orders-list">
-        <OrderCard />
-        <OrderCard />
-        <OrderCard />
-      </section>
+     <section className="orders-list">
+       {orders.map((order) => (
+        <OrderCard key={order.id} order={order} />
+       ))}
+</section>
     </main>
   )
 }
